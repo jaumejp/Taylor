@@ -38,9 +38,9 @@ window.CONFIG = {
 
   /* ---- TEXTOS PETITS ------------------------------------- */
   ui: {
-    voice: 'Ella canta',
+    voice: 'La cançó diu',
     us: 'Nosaltres',
-    notes: "Apunts d'en Jaume",
+    notes: 'Per què aquesta cançó',
     next: 'Ara ve',
     last: 'I ara, una carta',
     stackHint: 'toca la foto, que n’hi ha més',
@@ -88,7 +88,7 @@ window.CONFIG = {
         { canta: "Que no s'ho acaba de creure, de tan improbable que és el que li està passant.",
           nos: "Jo tampoc, a vegades. Per això ho he volgut deixar gravat: cada cançó és un tros de nosaltres. Les que ja hem viscut, i les que encara han de venir." },
       ],
-      notes: "Hi fa els cors Lana Del Rey. Al cap d'uns mesos en van treure una versió amb «més Lana», perquè les fans en volien més. Sí: ho he buscat.",
+      notes: "És una cançó sobre la sorpresa: que la persona que t'agrada et miri igual, i justament ara. Per això obre el disc. Tot el que ve després comença aquí, en el fet que tu també em miressis.",
     },
 
     /* 1 · AMICS ---------------------------------------------- */
@@ -110,14 +110,13 @@ window.CONFIG = {
         { canta: "Que tant de bo allò sigui la primera pàgina i no l'última.",
           nos: "Ho era. La primera." },
       ],
-      notes: "Dura gairebé sis minuts i no en sobra cap. «Taylor's Version» vol dir que l'ha tornat a gravar perquè sigui seva. D'aquí ve el títol d'aquest disc, per si no ho havies pillat.",
+      notes: "Parla de la nit que coneixes algú i ja no te'l treus del cap, i de l'esperança que allò sigui un principi. Jo vaig tenir aquesta nit amb tu molt abans que tu ho sabessis. No l'he oblidada mai.",
     },
 
     /* INTERLUDI · SENYALS (convidats: Els Amics de les Arts) -- */
     {
       n: '·', kick: 'Cara A · Interludi', side: 'A', era: 'amics', dot: '#FF5A5F',
       feat: 'Artista convidat',
-      voice: 'Ells canten',
       title: 'Senyals',
       when: 'Quan encara érem amics',
       song: 'Jean-Luc', artist: 'Els Amics de les Arts', album: 'Bed & Breakfast, 2009',
@@ -130,9 +129,9 @@ window.CONFIG = {
         { canta: "Una nit de cinema francès a la fresca que s'allarga, i ell que acaba dormint a casa d'ella. A l'habitació dels convidats.",
           nos: "Tu fas francès. Jo, escacs. En teoria hauria de saber llegir una posició. Amb tu no en llegia ni una." },
         { canta: "Es passa la nit sota un pòster de Godard donant-hi voltes: li agrado o no li agrado? I no gosa fer res.",
-          nos: "Molt més tard em vas dir que sí, que jo t'agradava des del principi. M'ho podries haver dit abans, eh. M'hauria estalviat unes quantes nits de pòster." },
+          nos: "Molt més tard em vas dir que sí, que jo t'agradava des del principi. Encara somric quan hi penso." },
       ],
-      notes: "També de les teves. Va d'un paio incapaç d'interpretar cap senyal. No sé per què m'hi sento tan identificat.",
+      notes: "Dos amics, una nit, i cap dels dos s'atreveix a dir res. Nosaltres vam ser això durant un temps: jo mirant-te i fent veure que no. Ara hi penso i em sembla bonic que comencéssim així, a poc a poc.",
     },
 
     /* 2 · EL COTXE ------------------------------------------- */
@@ -154,7 +153,7 @@ window.CONFIG = {
         { canta: "Que li tremolen les mans, i que ella no és de les que tremolen.",
           nos: "A mi tampoc em tremolen mai. Aquell dia, una mica." },
       ],
-      notes: "Per ella, «fearless» no és no tenir por. És tenir-ne i llançar-s'hi igualment. Aquell dia vaig aprovar la pràctica abans que la teoria.",
+      notes: "Per ella, ser «fearless» no és no tenir por: és tenir-ne i llançar-s'hi igualment. Aquell dia al cotxe jo en tenia, i molta. Ho tornaria a fer mil vegades.",
     },
 
     /* 3 · L'ESPERA -------------------------------------------- */
@@ -177,14 +176,13 @@ window.CONFIG = {
         { canta: "Que tots els camins equivocats la portaven on havia d'arribar.",
           nos: "Tu ja estiraves el fil. Jo només havia d'esperar a l'altra punta. Tenies [[R]]aó. Apunta-te-la, que ja en portes unes quantes." },
       ],
-      notes: "Diuen que ve d'una llegenda: un fil que uneix dues persones destinades a trobar-se. El disc és gris i de bosc, i per això aquestes fotos. (Sí, he mirat fins i tot els colors de cada disc.)",
+      notes: "Ve d'una llegenda: un fil que uneix dues persones destinades a trobar-se, per molt que triguin. M'agrada pensar que el nostre ja hi era quan ens creuàvem amb la colla, i que tu el vas saber veure abans que jo.",
     },
 
     /* 4 · 6 DE GENER (convidat: Manel) ------------------------ */
     {
       n: '4', side: 'A', era: 'manel', dot: '#4FB0A5',
       feat: 'Artista convidat',
-      voice: 'Ells canten',
       title: 'Sis de gener',
       when: '6 de gener de 2026',
       song: 'Al mar!', artist: 'Manel', album: 'Els millors professors europeus, 2008',
@@ -202,7 +200,7 @@ window.CONFIG = {
         { canta: "Ella prova l'aigua amb el peu. I s'hi fiquen.",
           nos: "D'aquell dia hi ha un missatge que diu «gràcies per fer-ho fàcil». Ho va ser. Ho segueix sent." },
       ],
-      notes: "Aquesta no l'he hagut d'estudiar: és de les teves. Del primer disc de Manel, el de l'ukelele. L'he posada aquí perquè la Taylor no ho té tot. No li diguis que ho he dit.",
+      notes: "Hi canten una parella que ja ho ha compartit gairebé tot, i el dia que per fi fan allò que els faltava. Aquell sis de gener nosaltres vam fer el mateix: deixar de ser «gairebé» i començar a ser.",
     },
 
     /* 5 · EL PRIMER T'ESTIMO ---------------------------------- */
@@ -229,7 +227,7 @@ window.CONFIG = {
         { canta: "I al final fa uns vots: estimar-lo, i ser exagerada i sincera tota la vida.",
           nos: "Els meus: fer-te riure, escoltar la Taylor amb tu i cantar-la, encara que sigui malament. El tercer ja el compleixo." },
       ],
-      notes: "La va escriure ella sola. El tros del final sona a vots de casament, i no és casualitat. Aquesta ja me la poso sense que m'ho demanis.",
+      notes: "La va escriure ella sola, una nit, al piano, i el final són uns vots de casament. No parla de grans gestos: parla d'una casa, unes llums i voler quedar-s'hi. És com t'estimo jo: en les coses de cada dia.",
     },
 
     /* 6 · LA NIT DE L'ESPELMA --------------------------------- */
@@ -254,7 +252,7 @@ window.CONFIG = {
         { canta: "Que també vol la part complicada i desendreçada de la vida amb ell.",
           nos: "Jo també. Cera inclosa." },
       ],
-      notes: "És la més esbojarrada del disc. He comprovat que no hi surt cap espelma. La nostra versió és millor.",
+      notes: "És una cançó sobre estar tan segur d'algú que tant és si no surt perfecte. Aquella nit no va sortir res com havia de sortir, i és un dels records que més m'estimo.",
     },
 
     /* 7 · EL PIS A BANYOLES ----------------------------------- */
@@ -277,14 +275,13 @@ window.CONFIG = {
         { canta: "I una entrada de casa amb una cistella de bàsquet.",
           nos: "Nosaltres hi posarem botes d'aigua, al rebedor. De totes les mides." },
       ],
-      notes: "És del disc nou, el de l'Ofèlia, que era l'única que jo coneixia de la ràdio. Ella diu que aquesta és la seva preferida del disc. La meva també, i no ho dic per quedar bé.",
+      notes: "Mentre tothom demana coses grans, ella només vol una persona, una casa i que els deixin tranquils. Diu que és la seva preferida del disc. La meva també, perquè la meva llista és la mateixa: tu, i un lloc on tornar.",
     },
 
     /* 8 · ELS QUE VINGUIN (convidat: Damien Rice) ------------- */
     {
       n: '8', side: 'B', era: 'rice', dot: '#8DB27A',
       feat: 'Artista convidat',
-      voice: 'Ell canta',
       title: 'Els que vinguin',
       when: 'Tres. O dos. O un',
       song: "I Don't Want to Change You", artist: 'Damien Rice', album: 'My Favourite Faded Fantasy, 2014',
@@ -301,7 +298,7 @@ window.CONFIG = {
         { canta: "Que l'amor que no es viu amb llibertat s'acaba ofegant.",
           nos: "És el que més m'agrada de nosaltres: que agafem les coses com venen, sense forçar res. [[R]]es a canviar. Ni de tu, ni del que vingui." },
       ],
-      notes: "També és de les teves. Ell no explica mai de què van les seves cançons, o sigui que l'he entesa a la meva manera. Em quedo aquesta versió.",
+      notes: "És una cançó sobre estimar sense demanar res a canvi i sense voler canviar l'altre. Així vull que sigui el que ha de venir: sense plans tancats. Vinguin els que vinguin, jo et trio a tu.",
     },
 
     /* 9 · SEMPRE ---------------------------------------------- */
@@ -323,7 +320,7 @@ window.CONFIG = {
         { canta: "Que no es converteixi mai en un desconegut de qui reconeixeria el riure a qualsevol lloc.",
           nos: "Aviat farà un any del nostre sis de gener. [[E]]n vull molts més. Tots." },
       ],
-      notes: "És l'última cançó d'un disc ple de soroll, i acaba amb un piano i prou. La gràcia no és el petó de les dotze. És qui es queda a recollir l'endemà.",
+      notes: "És l'última d'un disc ple de soroll, i acaba amb un piano i prou. Diu que l'amor no és el petó de les dotze, sinó qui es queda l'endemà a recollir. Jo vull ser el que es queda. Cada any.",
     },
   ],
 
