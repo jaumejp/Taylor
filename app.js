@@ -108,6 +108,9 @@
         if (t.photos.length > 1 && i < 2) s.appendChild(el('p', 'stack-hint rv', esc(C.ui.stackHint)));
       }
 
+      // vídeo curt (opcional)
+      if (t.video) s.appendChild(clip(t.video, true));
+
       // botó de la cançó
       const play = el('button', 'play rv',
         '<span class="play-ic" aria-hidden="true"></span>' +
@@ -145,6 +148,20 @@
         : esc(C.ui.last)));
       box.appendChild(s);
     });
+  }
+
+  // un vídeo mut que es posa en marxa sol quan entra a la pantalla
+  function clip(v, loop) {
+    const f = el('figure', 'clip rv');
+    const vid = document.createElement('video');
+    vid.src = v.src; if (v.poster) vid.poster = v.poster;
+    vid.muted = true; vid.playsInline = true; vid.loop = !!loop; vid.preload = 'metadata';
+    vid.setAttribute('muted', ''); vid.setAttribute('playsinline', '');
+    if (!loop) vid.controls = true;
+    if (v.alt) vid.setAttribute('aria-label', v.alt);
+    f.appendChild(vid);
+    if (v.cap) f.appendChild(el('figcaption', '', esc(v.cap)));
+    return f;
   }
 
   function shuffle(st) {
@@ -218,6 +235,7 @@
     $('#fnKicker').textContent = f.kicker;
     $('#fnPhoto').src = f.photo; $('#fnPhoto').alt = f.photoAlt || '';
     $('#fnCap').textContent = f.photoCap;
+    if (f.video) $('#fnKicker').after(clip(f.video, false));
     const L = $('#fnLetter');
     f.letter.forEach(p => L.appendChild(el('p', 'rv', rich(p))));
     $('#fnLove').textContent = f.love;
@@ -387,7 +405,7 @@
   /* =======================================================
      OBSERVADORS: aparicions, parella activa, capítol actiu
      ======================================================= */
-  let ioRv, ioPair, ioCh, active = -1, switchT = 0;
+  let ioRv, ioPair, ioCh, ioClip, active = -1, switchT = 0;
   function observeAll() {
     if (!('IntersectionObserver' in window)) { $$('.rv').forEach(e => e.classList.add('in')); $$('.pair').forEach(e => e.classList.add('on')); return; }
     ioRv = ioRv || new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ioRv.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
@@ -396,6 +414,11 @@
     $$('.rv').forEach(e => ioRv.observe(e));
     $$('.pair').forEach(e => ioPair.observe(e));
     $$('.ch').forEach(e => ioCh.observe(e));
+    ioClip = ioClip || new IntersectionObserver(es => es.forEach(e => {
+      const v = e.target;
+      if (e.isIntersecting) { if (!v.ended && !reduced) v.play().catch(() => {}); } else v.pause();
+    }), { threshold: 0.6 });
+    $$('.clip video').forEach(v => ioClip.observe(v));
   }
   function setActive(i, sec) {
     if (i === active) return;

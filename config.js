@@ -211,6 +211,7 @@ window.CONFIG = {
       title: "El primer t'estimo",
       when: "4 d'abril de 2026",
       song: 'Lover', artist: 'Taylor Swift', album: 'Lover, 2019',
+      video: { src: 'media/llums.mp4', poster: 'media/llums.jpg', cap: 'aquell vespre, sota totes les llums', alt: 'Vídeo de les llums de Nadal' },
       spotify: '1dGr1c8CrMLDpV6mPbImSI',
       photos: [
         { src: 'photos/n8.jpg', cap: 'les llums, fins al gener', alt: 'Natàlia i Jaume sota un túnel de llums blanques' },
@@ -332,6 +333,7 @@ window.CONFIG = {
     photo: 'photos/o3.jpg',
     photoAlt: 'Natàlia i Jaume abraçats al capvespre',
     photoCap: 'tu i jo',
+    video: { src: 'media/resum.mp4', poster: 'media/resum.jpg', cap: 'tot el disc, en mig minut', alt: 'Vídeo resum de la nostra història' },
     letter: [
       'Natàlia,',
       "Vaig començar a escoltar-la per entendre què hi veies. He acabat fent-te un disc.",
