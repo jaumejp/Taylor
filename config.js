@@ -24,13 +24,13 @@ window.CONFIG = {
     photo: 'photos/o4.jpg',
     photoAlt: 'Natàlia i Jaume al capvespre',
     sticker: "Jaume's Version",
-    title: 'El nostre any',
+    title: 'El nostre disc',
     version: "(Jaume's Version)",
     confession: [
-      'Jo era més de Lana del Rey.',
-      'Tu, de Taylor Swift. De sempre.',
-      "M'he posat a escoltar-la. Tota. Amb llibreta.",
-      "Natàlia: ara t'entenc.",
+      "T'he fet un disc.",
+      "Les cançons són de la Taylor, i d'uns quants convidats que t'agraden.",
+      'La història és la nostra.',
+      'Natàlia: és per a tu.',
     ],
     button: "Posa l'agulla",
     hint: 'Millor amb auriculars, i sense pressa',
@@ -74,21 +74,21 @@ window.CONFIG = {
     /* 0 · PRÒLEG -------------------------------------------- */
     {
       n: '0', kick: 'Cara A · Pròleg', side: 'A', era: 'midnights', dot: '#A9B8EE', fx: 'snow',
-      title: 'La treva',
+      title: 'Nevar a la platja',
       when: 'Abans de la primera cançó',
       song: 'Snow on the Beach', artist: 'Taylor Swift feat. Lana Del Rey', album: 'Midnights, 2022',
       spotify: '1wtOxkiel43cVs0Yux5Q4h',
       photos: [
-        { src: 'photos/n2.jpg', cap: 'terreny neutral', alt: 'Natàlia i Jaume de nit, amb llums blaves' },
-        { src: 'photos/n7.jpg', cap: 'tu, de Taylor. jo, ja ho veurem', alt: 'Natàlia i Jaume sota un túnel de llums' },
+        { src: 'photos/n2.jpg', cap: 'abans de tot', alt: 'Natàlia i Jaume de nit, amb llums blaves' },
+        { src: 'photos/n7.jpg', cap: 'tu i jo, i moltes llums', alt: 'Natàlia i Jaume sota un túnel de llums' },
       ],
       pairs: [
-        { canta: "Que enamorar-se alhora que l'altre és tan estrany i tan bonic com veure nevar a la platja.",
-          nos: "Tu eres de Taylor. Jo, més de Lana. Resulta que tenen una cançó juntes. Comencem per aquí, que és terreny neutral." },
+        { canta: "Que agradar-se tots dos alhora és tan estrany i tan bonic com veure nevar a la platja.",
+          nos: "A nosaltres ens va passar. Vam trigar una mica a dir-nos-ho, això sí. Aquest disc explica com va anar." },
         { canta: "Que no s'ho acaba de creure, de tan improbable que és el que li està passant.",
-          nos: "A l'última sorpresa et vaig posar una altra música de fons. Aquesta vegada mana ella. Tot el disc. Ja t'ho he dit: treva." },
+          nos: "Jo tampoc, a vegades. Per això ho he volgut deixar gravat: cada cançó és un tros de nosaltres. Les que ja hem viscut, i les que encara han de venir." },
       ],
-      notes: "Lana hi fa els cors i prou. Les fans es van queixar tant que al cap d'uns mesos en van treure una versió amb «més Lana». Sí: ho he buscat.",
+      notes: "Hi fa els cors Lana Del Rey. Al cap d'uns mesos en van treure una versió amb «més Lana», perquè les fans en volien més. Sí: ho he buscat.",
     },
 
     /* 1 · AMICS ---------------------------------------------- */
@@ -228,7 +228,7 @@ window.CONFIG = {
         { canta: "I al final fa uns vots: estimar-lo, i ser exagerada i sincera tota la vida.",
           nos: "Els meus: fer-te riure, escoltar la Taylor amb tu i cantar-la, encara que sigui malament. El tercer ja el compleixo." },
       ],
-      notes: "La va escriure ella sola. El tros del final sona a vots de casament, i no és casualitat. Aquí vaig deixar de fer broma. Una mica.",
+      notes: "La va escriure ella sola. El tros del final sona a vots de casament, i no és casualitat. Aquesta ja me la poso sense que m'ho demanis.",
     },
 
     /* 6 · LA NIT DE L'ESPELMA --------------------------------- */
@@ -245,7 +245,7 @@ window.CONFIG = {
       ],
       pairs: [
         { canta: "Que al principi es va fer la interessant, i després va córrer a llegir-se els llibres que li agraden a ell.",
-          nos: "Jo m'he posat a escoltar Taylor Swift amb llibreta. Cadascú fa el que pot." },
+          nos: "Jo m'he après les cançons de la teva cantant preferida. Cadascú fa el que pot." },
         { canta: "Records ximples: una piscina glaçada, una paret pintada entre tots dos, despertar-se al seu costat.",
           nos: "El nostre record ximple: una de les primeres nits, una espelma encesa i una idea que semblava molt bona. No ho era. L'espelma va acabar a terra, i la cera, per tot arreu." },
         { canta: "Que li agrada tot el que brilla, però que amb ell es casaria amb anells de paper.",
@@ -347,11 +347,13 @@ window.CONFIG = {
   /* ---- MISSATGE AMAGAT ----------------------------------- */
   egg: {
     kicker: 'Hidden track',
-    lead: "Als llibrets dels primers discos, ella hi amagava missatges: lletres en majúscula que, juntes, deien alguna cosa. Aquí n'hi ha una de daurada a cada cançó, de la 1 a la 9. Per ordre.",
-    placeholder: '··· ······',
+    lead: "Als llibrets dels primers discos, ella hi amagava missatges: lletres en majúscula que, juntes, deien alguna cosa. Aquí n'hi ha una de daurada a cada cançó, de la 1 a la 9. Escriu què creus que diuen.",
+    legend: 'Verd: la lletra és al seu lloc. Groc: hi és, però en un altre lloc. Gris: no hi és.',
+    inputLabel: 'Escriu el missatge amagat',
     button: 'Prova-ho',
     right: "L'has trobat.",
-    wrong: 'Encara no. Una lletra daurada per cançó, de la 1 a la 9.',
+    wrong: 'Encara no. Mira els colors i torna-hi.',
+    short: 'Falten lletres.',
   },
   hidden: {
     kicker: 'Hidden track',

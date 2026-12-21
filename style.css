@@ -1,5 +1,5 @@
 /* =========================================================
-   EL NOSTRE ANY (JAUME'S VERSION)
+   EL NOSTRE DISC (JAUME'S VERSION)
    Cada capítol porta els colors de l'era del seu disc.
    ========================================================= */
 :root{
@@ -30,6 +30,7 @@ img{display:block;max-width:100%}
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;width:100%;
   padding:0 24px;border-radius:28px;font-weight:700;font-size:17px;transition:transform .15s ease, opacity .2s}
 .btn:active{transform:scale(.97)}
+.btn[hidden]{display:none}
 .btn-gold{background:var(--gold);color:var(--navy)}
 .btn-ghost{border:1px solid var(--accent);color:var(--accent);min-height:48px;font-size:15px}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -204,14 +205,24 @@ body.started .disc{transform:translateX(42%);animation:spin 6s linear infinite}
 .letter p:first-child{font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--ivory)}
 .love{font-family:var(--serif);font-style:italic;font-size:54px;line-height:1;color:var(--gold)}
 .sign{font-family:var(--hand);font-size:30px;color:var(--ivory)}
-.egg-box{margin-top:26px;background:var(--navy2);border-radius:18px;padding:22px 20px;display:flex;flex-direction:column;gap:12px}
+.egg-box{margin-top:26px;background:var(--navy2);border-radius:18px;padding:22px 14px;display:flex;flex-direction:column;gap:12px}
 .egg-lead{font-size:15px;color:#DAD6E6}
-.egg-found{display:flex;gap:6px;flex-wrap:wrap;font-family:var(--serif);font-size:24px;color:var(--gold);min-height:30px}
-.egg-found span{width:24px;text-align:center;border-bottom:1.5px solid rgba(240,195,106,.5)}
-#eggForm{display:flex;flex-direction:column;gap:10px}
-#eggInput{font:inherit;font-size:20px;letter-spacing:.12em;text-transform:uppercase;text-align:center;color:var(--ivory);background:#14152a;
-  border:1.5px solid #3a3d66;border-radius:14px;height:54px;padding:0 14px;outline:none}
-#eggInput:focus{border-color:var(--gold)}
+#eggForm{display:flex;flex-direction:column;gap:12px}
+.wd-wrap{position:relative}
+.wd{display:flex;flex-direction:column;gap:6px}
+.wd-row{display:flex;gap:4px;justify-content:center}
+.wd-gap{width:8px;flex:none}
+.wd-t{flex:1;max-width:34px;aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;border-radius:6px;
+  border:1.5px solid #3a3d66;background:#14152a;color:var(--ivory);font-weight:700;font-size:18px;text-transform:uppercase;
+  transition:transform .25s ease, background .01s linear .12s, border-color .01s linear .12s, color .01s linear .12s}
+.wd-t.fill{border-color:#6a6e9c}
+.wd-t.cursor{border-color:var(--gold);box-shadow:0 0 0 2px rgba(240,195,106,.25)}
+.wd-t.flip{transform:rotateX(90deg)}
+.wd-t.ok{background:#3FA672;border-color:#3FA672;color:#fff}
+.wd-t.mid{background:#E0B04A;border-color:#E0B04A;color:#17182B}
+.wd-t.no{background:#33355A;border-color:#33355A;color:#B9B6CC}
+.wd-input{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:16px;border:0;background:none;color:transparent;caret-color:transparent}
+.wd-legend{font-size:12.5px;line-height:1.45;color:var(--mute)}
 .egg-msg{font-size:14px;color:var(--gold);min-height:20px;text-align:center}
 .egg-box.shake{animation:shake .4s}
 @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}

@@ -1,5 +1,5 @@
 /* =========================================================
-   EL NOSTRE ANY (JAUME'S VERSION) — lògica
+   EL NOSTRE DISC (JAUME'S VERSION) — lògica
    Tot el contingut és a config.js. Aquí no cal tocar res.
    ========================================================= */
 (function () {
@@ -229,20 +229,75 @@
     $('#eggKicker').textContent = e.kicker;
     $('#eggLead').textContent = e.lead;
     $('#eggBtn').textContent = e.button;
-    $('#eggInput').placeholder = e.placeholder;
-    $('#eggFound').innerHTML = C.secret.split('').map(ch => ch === ' ' ? '<i style="width:10px"></i>' : '<span>&nbsp;</span>').join('');
+    $('#eggLegend').textContent = e.legend;
+    initWordle();
+  }
+
+  /* ---------- el missatge amagat, com un joc de lletres ----------
+     Verd: lletra al seu lloc. Groc: hi és, en un altre lloc. Gris: no hi és.
+     Intents il·limitats; cada intent queda a la vista. */
+  function initWordle() {
+    const e = C.egg, S = norm(C.secret), N = S.length;
+    const groups = C.secret.trim().split(/\s+/).map(w => norm(w).length);
+    const wd = $('#wd'), inp = $('#eggInput'), msg = $('#eggMsg');
+    let row = null, cur = '', busy = false, solved = false;
+    inp.setAttribute('aria-label', e.inputLabel);
+    inp.maxLength = N + groups.length;
+
+    const tiles = () => $$('.wd-t', row);
+    function newRow() {
+      row = el('div', 'wd-row');
+      groups.forEach((g, gi) => {
+        if (gi) row.appendChild(el('i', 'wd-gap'));
+        for (let k = 0; k < g; k++) row.appendChild(el('span', 'wd-t'));
+      });
+      wd.appendChild(row);
+      cur = ''; inp.value = '';
+      paint();
+    }
+    function paint() {
+      const focused = document.activeElement === inp;
+      tiles().forEach((t, i) => {
+        t.textContent = cur[i] || '';
+        t.classList.toggle('fill', !!cur[i]);
+        t.classList.toggle('cursor', focused && i === Math.min(cur.length, N - 1));
+      });
+    }
+    function score(g) {
+      const res = Array(N).fill('no'), left = {};
+      for (let i = 0; i < N; i++) { if (g[i] === S[i]) res[i] = 'ok'; else left[S[i]] = (left[S[i]] || 0) + 1; }
+      for (let i = 0; i < N; i++) { if (res[i] !== 'ok' && left[g[i]] > 0) { res[i] = 'mid'; left[g[i]]--; } }
+      return res;
+    }
+    function shake() { const b = $('#eggBox'); b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake'); }
+
+    inp.addEventListener('input', () => { if (busy || solved) { inp.value = cur; return; } cur = norm(inp.value).slice(0, N); inp.value = cur; msg.textContent = ''; paint(); });
+    inp.addEventListener('focus', paint);
+    inp.addEventListener('blur', paint);
     $('#eggForm').addEventListener('submit', ev => {
       ev.preventDefault();
-      if (norm($('#eggInput').value) === norm(C.secret)) {
-        $('#eggMsg').textContent = e.right;
-        $('#eggFound').innerHTML = C.secret.split('').map(ch => ch === ' ' ? '<i style="width:10px"></i>' : '<span>' + esc(ch) + '</span>').join('');
-        $('#eggInput').blur();
-        revealHidden();
-      } else {
-        $('#eggMsg').textContent = e.wrong;
-        const b = $('#eggBox'); b.classList.remove('shake'); void b.offsetWidth; b.classList.add('shake');
-      }
+      if (busy || solved) return;
+      if (cur.length < N) { msg.textContent = e.short; shake(); inp.focus(); return; }
+      busy = true;
+      const res = score(cur), ts = tiles(), step = reduced ? 0 : 130;
+      ts.forEach((t, i) => {
+        t.classList.remove('cursor');
+        setTimeout(() => { t.classList.add('flip'); setTimeout(() => { t.classList.add(res[i]); t.classList.remove('flip'); }, reduced ? 0 : 130); }, i * step);
+      });
+      setTimeout(() => {
+        busy = false;
+        if (res.every(r => r === 'ok')) {
+          solved = true; msg.textContent = e.right; inp.blur(); inp.disabled = true;
+          $('#eggBtn').hidden = true;
+          revealHidden();
+        } else {
+          msg.textContent = e.wrong;
+          newRow();
+          if (document.activeElement === inp) paint();
+        }
+      }, N * step + 320);
     });
+    newRow();
   }
   function revealHidden() {
     const h = C.hidden, box = $('#hiddenTrack');

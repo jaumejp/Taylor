@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#17182B">
 <meta name="robots" content="noindex, nofollow">
-<title>El nostre any (Jaume's Version)</title>
+<title>El nostre disc (Jaume's Version)</title>
 <meta name="description" content="Un disc per a tu">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,9 +59,12 @@
     <div class="egg-box rv" id="eggBox">
       <p class="kicker" id="eggKicker"></p>
       <p class="egg-lead" id="eggLead"></p>
-      <div class="egg-found" id="eggFound" aria-hidden="true"></div>
       <form id="eggForm" autocomplete="off">
-        <input id="eggInput" type="text" inputmode="text" autocapitalize="characters" spellcheck="false" aria-label="El missatge amagat">
+        <div class="wd-wrap">
+          <div class="wd" id="wd" aria-live="polite"></div>
+          <input id="eggInput" class="wd-input" type="text" inputmode="text" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false">
+        </div>
+        <p class="wd-legend" id="eggLegend"></p>
         <button class="btn btn-gold" type="submit" id="eggBtn"></button>
       </form>
       <p class="egg-msg" id="eggMsg" role="status"></p>
