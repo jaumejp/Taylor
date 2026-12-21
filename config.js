@@ -264,8 +264,9 @@ window.CONFIG = {
       song: 'Wi$h Li$t', artist: 'Taylor Swift', album: 'The Life of a Showgirl, 2025',
       spotify: '2TEQvxxQabwLQMqWMg1qGu',
       photos: [
-        { src: 'future/futur-pis.jpg', cap: 'el balcó', alt: "Un balcó amb vistes a l'estany de Banyoles" },
-        { src: 'future/futur-sofa.jpg', cap: 'les llums, fins al gener (encara)', alt: 'Una parella al sofà amb un nen adormit, vistos d’esquena' },
+        { src: 'future/futur-balco.jpg', cap: 'el balcó, i dos llogaters nous', alt: "Nosaltres al balcó amb dos nens petits i l'estany de Banyoles al fons" },
+        { src: 'future/futur-pis.jpg', cap: 'cafè per a dos, de moment', alt: "Un balcó amb vistes a l'estany de Banyoles" },
+        { src: 'future/futur-sofa.jpg', cap: 'les llums, fins al gener (encara)', alt: 'Nosaltres al sofà amb tres nens, amb les llums de Nadal al fons' },
       ],
       pairs: [
         { canta: "Que tothom vol alguna cosa: iots, premis, sortir a les portades.",
@@ -288,8 +289,8 @@ window.CONFIG = {
       song: "I Don't Want to Change You", artist: 'Damien Rice', album: 'My Favourite Faded Fantasy, 2014',
       spotify: '2WOpBtXX02RS4UCzBholDq',
       photos: [
+        { src: 'future/futur-passeig.jpg', cap: "diumenge, volta a l'estany", alt: "Nosaltres passejant vora l'estany amb tres nens" },
         { src: 'future/futur-rebedor.jpg', cap: 'cinc parells de botes (o els que siguin)', alt: 'Un rebedor amb abrics i botes de totes les mides' },
-        { src: 'future/futur-estany.jpg', cap: "diumenge, volta a l'estany", alt: 'Una família passejant vora l’estany, d’esquena' },
       ],
       pairs: [
         { canta: "Que serà a prop sempre que ella vulgui, i que no vol canviar-la ni fer-li canviar d'idea.",
@@ -310,7 +311,8 @@ window.CONFIG = {
       song: "New Year's Day", artist: 'Taylor Swift', album: 'reputation, 2017',
       spotify: '7F5oktn5YOsR9eR5YsFtqb',
       photos: [
-        { src: 'future/futur-sempre.jpg', cap: "el mateix banc, d'aquí molts anys", alt: 'Una parella gran asseguda en un banc davant l’estany, d’esquena' },
+        { src: 'future/futur-vells.jpg', cap: "el mateix banc, d'aquí molts anys", alt: "Nosaltres de grans, asseguts en un banc davant l'estany" },
+        { src: 'future/futur-vells-familia.jpg', cap: 'i ells, ja grans', alt: "Nosaltres de grans amb tres fills adults, vora l'estany" },
       ],
       pairs: [
         { canta: "La festa s'ha acabat. Hi ha purpurina per terra, i cera d'espelma.",
