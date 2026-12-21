@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#17182B">
+<meta name="robots" content="noindex, nofollow">
+<title>El nostre any (Jaume's Version)</title>
+<meta name="description" content="Un disc per a tu">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked" data-era="cover">
+
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main id="app">
+
+  <!-- PORTADA -->
+  <section id="cover" class="cover">
+    <div class="cover-top"><span id="cvNames"></span><span id="cvYear"></span></div>
+    <div class="sleeve" id="sleeve">
+      <div class="disc" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
+      <div class="art">
+        <img id="cvPhoto" alt="">
+        <span class="sticker" id="cvSticker"></span>
+      </div>
+    </div>
+    <h1 class="cover-title"><span id="cvTitle"></span><em id="cvVersion"></em></h1>
+    <div class="confession" id="cvConfession"></div>
+    <div class="cover-cta">
+      <button class="btn btn-gold" id="startBtn"></button>
+      <p class="hint" id="cvHint"></p>
+    </div>
+  </section>
+
+  <!-- TRACKLIST -->
+  <section id="tracklist" class="tracklist">
+    <p class="kicker" id="tlKicker"></p>
+    <h2 class="h-big" id="tlTitle"></h2>
+    <p class="lead" id="tlLead"></p>
+    <div id="tlRows"></div>
+  </section>
+
+  <!-- CAPÍTOLS (generats des de config.js) -->
+  <div id="chapters"></div>
+
+  <!-- FINAL -->
+  <section id="final" class="final" data-era="cover">
+    <div class="garland" aria-hidden="true"></div>
+    <p class="kicker" id="fnKicker"></p>
+    <div class="polaroid final-photo rv"><img id="fnPhoto" alt="" loading="lazy"><span id="fnCap"></span></div>
+    <div class="letter" id="fnLetter"></div>
+    <p class="love rv" id="fnLove"></p>
+    <p class="sign rv" id="fnSign"></p>
+
+    <div class="egg-box rv" id="eggBox">
+      <p class="kicker" id="eggKicker"></p>
+      <p class="egg-lead" id="eggLead"></p>
+      <div class="egg-found" id="eggFound" aria-hidden="true"></div>
+      <form id="eggForm" autocomplete="off">
+        <input id="eggInput" type="text" inputmode="text" autocapitalize="characters" spellcheck="false" aria-label="El missatge amagat">
+        <button class="btn btn-gold" type="submit" id="eggBtn"></button>
+      </form>
+      <p class="egg-msg" id="eggMsg" role="status"></p>
+    </div>
+
+    <div class="hidden-track" id="hiddenTrack" hidden>
+      <p class="kicker" id="htKicker"></p>
+      <h2 class="h-big" id="htTitle"></h2>
+      <div id="htBody"></div>
+      <video id="htVideo" playsinline muted loop preload="none" hidden></video>
+    </div>
+
+    <button class="btn btn-ghost" id="againBtn"></button>
+  </section>
+</main>
+
+<!-- botó flotant: tornar al tracklist -->
+<button id="mini" class="mini" aria-label="Tracklist" hidden>
+  <span class="mini-disc" aria-hidden="true"></span>
+</button>
+
+<!-- reproductor fix a baix -->
+<div id="dock" class="dock" hidden>
+  <p class="dock-nudge" id="dockNudge"></p>
+  <div class="dock-frame"><div id="sp"></div></div>
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+</body>
+</html>

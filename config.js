@@ -1,0 +1,366 @@
+/* =========================================================
+   CONFIGURACIÓ — EDITA NOMÉS AQUEST FITXER
+   =========================================================
+   Tot el contingut del regal és aquí: textos, cançons i fotos.
+   No cal tocar app.js ni style.css.
+
+   · "canta" = què diu la cançó, explicat amb paraules nostres
+               (no hi copiïs la lletra original: té drets d'autor).
+   · "nos"   = què vam viure nosaltres.
+   · [[X]]   = lletra daurada amagada. Juntes, de la cançó 1 a la 9,
+               formen la paraula de "secret". Si canvies un text,
+               vigila de no perdre'n cap.
+   · spotify = l'identificador de la cançó (el tros final de l'enllaç
+               open.spotify.com/track/XXXXXXXX).
+   ========================================================= */
+window.CONFIG = {
+
+  names: 'Natàlia & Jaume',
+  year: '2026',
+  secret: 'PER SEMPRE',
+
+  /* ---- PORTADA ------------------------------------------- */
+  cover: {
+    photo: 'photos/o4.jpg',
+    photoAlt: 'Natàlia i Jaume al capvespre',
+    sticker: "Jaume's Version",
+    title: 'El nostre any',
+    version: "(Jaume's Version)",
+    confession: [
+      'Jo era més de Lana del Rey.',
+      'Tu, de Taylor Swift. De sempre.',
+      "M'he posat a escoltar-la. Tota. Amb llibreta.",
+      "Natàlia: ara t'entenc.",
+    ],
+    button: "Posa l'agulla",
+    hint: 'Millor amb auriculars, i sense pressa',
+  },
+
+  /* ---- TEXTOS PETITS ------------------------------------- */
+  ui: {
+    voice: 'Ella canta',
+    us: 'Nosaltres',
+    notes: "Apunts d'en Jaume",
+    next: 'Ara ve',
+    last: 'I ara, una carta',
+    stackHint: 'toca la foto, que n’hi ha més',
+    playLabel: 'Escolta',
+    nudge: 'Toca ▶ al reproductor per sentir-la',
+  },
+
+  tracklist: {
+    kicker: 'Contraportada',
+    title: 'Tracklist',
+    lead: 'Cada cançó és un tros de la nostra història. Baixa a poc a poc: la música canvia sola.',
+  },
+  sides: {
+    A: 'Cara A · El que hem viscut',
+    B: 'Cara B · From the Vault',
+  },
+
+  /* ---- EL VAULT (porta del futur) ------------------------ */
+  vault: {
+    kicker: 'Cara B',
+    dial: '13',
+    title: 'From the Vault',
+    lead: "Ella en diu «vault» de les cançons que va escriure i va guardar en un calaix, fins que va arribar el moment de treure-les. Les nostres encara no han sortit.",
+    button: 'Obre el vault',
+    stamp: 'Encara no ha passat',
+  },
+
+  /* ---- LES CANÇONS --------------------------------------- */
+  tracks: [
+
+    /* 0 · PRÒLEG -------------------------------------------- */
+    {
+      n: '0', kick: 'Cara A · Pròleg', side: 'A', era: 'midnights', dot: '#A9B8EE', fx: 'snow',
+      title: 'La treva',
+      when: 'Abans de la primera cançó',
+      song: 'Snow on the Beach', artist: 'Taylor Swift feat. Lana Del Rey', album: 'Midnights, 2022',
+      spotify: '1wtOxkiel43cVs0Yux5Q4h',
+      photos: [
+        { src: 'photos/n2.jpg', cap: 'terreny neutral', alt: 'Natàlia i Jaume de nit, amb llums blaves' },
+        { src: 'photos/n7.jpg', cap: 'tu, de Taylor. jo, ja ho veurem', alt: 'Natàlia i Jaume sota un túnel de llums' },
+      ],
+      pairs: [
+        { canta: "Que enamorar-se alhora que l'altre és tan estrany i tan bonic com veure nevar a la platja.",
+          nos: "Tu eres de Taylor. Jo, més de Lana. Resulta que tenen una cançó juntes. Comencem per aquí, que és terreny neutral." },
+        { canta: "Que no s'ho acaba de creure, de tan improbable que és el que li està passant.",
+          nos: "A l'última sorpresa et vaig posar una altra música de fons. Aquesta vegada mana ella. Tot el disc. Ja t'ho he dit: treva." },
+      ],
+      notes: "Lana hi fa els cors i prou. Les fans es van queixar tant que al cap d'uns mesos en van treure una versió amb «més Lana». Sí: ho he buscat.",
+    },
+
+    /* 1 · AMICS ---------------------------------------------- */
+    {
+      n: '1', side: 'A', era: 'speaknow', dot: '#B98BE0',
+      title: 'Primer, amics',
+      when: 'Palafrugell',
+      song: "Enchanted (Taylor's Version)", artist: 'Taylor Swift', album: "Speak Now (Taylor's Version)",
+      spotify: '3sW3oSbzsfecv9XoUdGs7h',
+      photos: [
+        { src: 'photos/n3.jpg', cap: 'encantat', alt: 'Natàlia i Jaume sota llums liles' },
+        { src: 'photos/n4.jpg', cap: 'de conèixer-te', alt: 'Natàlia i Jaume sota llums blaves' },
+      ],
+      pairs: [
+        { canta: "Una nit qualsevol, somriures de compromís, i de cop algú a l'altra punta de la sala que ho canvia tot.",
+          nos: "[[P]]alafrugell. Érem amics d'amics: sortíem en colla i ens trobàvem de tant en tant. Jo et vaig veure i ja està. Ja ho sabia." },
+        { canta: "Que se'n torna a casa vermella, preguntant-se si l'altre també ho ha notat.",
+          nos: "Tu em veies «interessant, però inabastable». Jo tornava a casa fent veure que res. Em va durar força, fer veure que res." },
+        { canta: "Que tant de bo allò sigui la primera pàgina i no l'última.",
+          nos: "Ho era. La primera." },
+      ],
+      notes: "Dura gairebé sis minuts i no en sobra cap. «Taylor's Version» vol dir que l'ha tornat a gravar perquè sigui seva. D'aquí ve el títol d'aquest disc, per si no ho havies pillat.",
+    },
+
+    /* INTERLUDI · SENYALS (convidats: Els Amics de les Arts) -- */
+    {
+      n: '·', kick: 'Cara A · Interludi', side: 'A', era: 'amics', dot: '#FF5A5F',
+      feat: 'Artista convidat',
+      voice: 'Ells canten',
+      title: 'Senyals',
+      when: 'Quan encara érem amics',
+      song: 'Jean-Luc', artist: 'Els Amics de les Arts', album: 'Bed & Breakfast, 2009',
+      spotify: '5KLRR7qPSJH4XHd6DrjOgQ',
+      photos: [
+        { src: 'photos/o2.jpg', cap: 'amics, deien', alt: 'Natàlia i Jaume fent-se una foto en una celebració' },
+        { src: 'photos/o5.jpg', cap: 'cap senyal, zero', alt: 'Natàlia i Jaume mudats, al capvespre' },
+      ],
+      pairs: [
+        { canta: "Una nit de cinema francès a la fresca que s'allarga, i ell que acaba dormint a casa d'ella. A l'habitació dels convidats.",
+          nos: "Tu fas francès. Jo, escacs. En teoria hauria de saber llegir una posició. Amb tu no en llegia ni una." },
+        { canta: "Es passa la nit sota un pòster de Godard donant-hi voltes: li agrado o no li agrado? I no gosa fer res.",
+          nos: "Molt més tard em vas dir que sí, que jo t'agradava des del principi. M'ho podries haver dit abans, eh. M'hauria estalviat unes quantes nits de pòster." },
+      ],
+      notes: "També de les teves. Va d'un paio incapaç d'interpretar cap senyal. No sé per què m'hi sento tan identificat.",
+    },
+
+    /* 2 · EL COTXE ------------------------------------------- */
+    {
+      n: '2', side: 'A', era: 'fearless', dot: '#E0B04A', fx: 'sparks',
+      title: 'El cotxe',
+      when: 'Un dia que et vaig demanar si podíem quedar',
+      song: "Fearless (Taylor's Version)", artist: 'Taylor Swift', album: "Fearless (Taylor's Version)",
+      spotify: '77sMIMlNaSURUAXq5coCxE',
+      photos: [
+        { src: 'photos/n6.jpg', cap: 'sense por', alt: 'Natàlia i Jaume davant de llums daurades' },
+        { src: 'photos/n1.jpg', cap: '(una mica sí)', alt: 'Natàlia i Jaume amb llums daurades al fons' },
+      ],
+      pairs: [
+        { canta: "Un cotxe, el carrer moll, i unes ganes boges de ballar allà mateix, al mig de l'aparcament.",
+          nos: "El nostre també va ser un cotxe. El meu. [[E]]t vaig demanar si podíem quedar i t'ho vaig dir tot, sense pla B." },
+        { canta: "Que amb ell es llançaria de cap. Sense saber per què, però sense por.",
+          nos: "Jo m'hi vaig llançar. Tu et vas quedar en xoc i em vas dir que ho havies de processar. És just: jo també ho hauria hagut de processar." },
+        { canta: "Que li tremolen les mans, i que ella no és de les que tremolen.",
+          nos: "A mi tampoc em tremolen mai. Aquell dia, una mica." },
+      ],
+      notes: "Per ella, «fearless» no és no tenir por. És tenir-ne i llançar-s'hi igualment. Aquell dia vaig aprovar la pràctica abans que la teoria.",
+    },
+
+    /* 3 · L'ESPERA -------------------------------------------- */
+    {
+      n: '3', side: 'A', era: 'folklore', dot: '#B8B8B0', fx: 'thread',
+      title: '«Ja ens arribarà el moment»',
+      when: 'Octubre de 2025',
+      song: 'invisible string', artist: 'Taylor Swift', album: 'folklore, 2020',
+      spotify: '6VsvKPJ4xjVNKpI8VVZ3SV',
+      photos: [
+        { src: 'photos/n9.jpg', cap: 'el fil', alt: 'Natàlia i Jaume abraçats a la muntanya' },
+        { src: 'photos/n10.jpg', cap: "a l'altra punta, jo", alt: 'Natàlia i Jaume asseguts al bosc' },
+      ],
+      pairs: [
+        { canta: "Que hi havia un fil invisible que els lligava des de molt abans de trobar-se.",
+          nos: "Vas estar una setmana pensant-hi. Després vam quedar i em vas dir que no era el nostre moment. No era un no. Era un «encara no»." },
+        { canta: "Que el temps és curiós: tot el que semblava una volta era, en realitat, el camí.",
+          msg: { text: "Ja ens arribarà el moment, n'estic segura 😊", when: '24/10/25 · 21:31' },
+          nos: "Ho vas escriure tu. Jo me'l vaig llegir unes quantes vegades. Bastantes." },
+        { canta: "Que tots els camins equivocats la portaven on havia d'arribar.",
+          nos: "Tu ja estiraves el fil. Jo només havia d'esperar a l'altra punta. Tenies [[R]]aó. Apunta-te-la, que ja en portes unes quantes." },
+      ],
+      notes: "Diuen que ve d'una llegenda: un fil que uneix dues persones destinades a trobar-se. El disc és gris i de bosc, i per això aquestes fotos. (Sí, he mirat fins i tot els colors de cada disc.)",
+    },
+
+    /* 4 · 6 DE GENER (convidat: Manel) ------------------------ */
+    {
+      n: '4', side: 'A', era: 'manel', dot: '#4FB0A5',
+      feat: 'Artista convidat',
+      voice: 'Ells canten',
+      title: 'Sis de gener',
+      when: '6 de gener de 2026',
+      song: 'Al mar!', artist: 'Manel', album: 'Els millors professors europeus, 2008',
+      spotify: '4KQPAGQNStZaWiewr83fwM',
+      photos: [
+        { src: 'photos/n14.jpg', cap: 'per fi', alt: 'Natàlia i Jaume a casa' },
+        { src: 'photos/n11.jpg', cap: 'nosaltres', alt: 'Natàlia i Jaume en un restaurant' },
+        { src: 'photos/n12.jpg', cap: 'i ja està', alt: 'Natàlia i Jaume en un restaurant' },
+      ],
+      pairs: [
+        { canta: "Que ja ho han fet gairebé tot junts: sopars, ballar sota un fanal, viatges en cotxe, vespres vora el foc.",
+          nos: "Nosaltres també ho havíem fet gairebé tot: sortir en colla, riure, parlar hores, fins i tot una declaració dins d'un cotxe. Tot, menys una cosa." },
+        { canta: "Que només els en falta una: banyar-se junts al mar. I avui, per fi, hi van.",
+          nos: "[[S]]is de gener de 2026. Mentre tothom obria regals, nosaltres ens vam donar permís per començar. No era estiu ni hi havia platja, però ens hi vam tirar igual." },
+        { canta: "Ella prova l'aigua amb el peu. I s'hi fiquen.",
+          nos: "D'aquell dia hi ha un missatge que diu «gràcies per fer-ho fàcil». Ho va ser. Ho segueix sent." },
+      ],
+      notes: "Aquesta no l'he hagut d'estudiar: és de les teves. Del primer disc de Manel, el de l'ukelele. L'he posada aquí perquè la Taylor no ho té tot. No li diguis que ho he dit.",
+    },
+
+    /* 5 · EL PRIMER T'ESTIMO ---------------------------------- */
+    {
+      n: '5', side: 'A', era: 'lover', dot: '#F2A7C3', fx: 'lights',
+      title: "El primer t'estimo",
+      when: "4 d'abril de 2026",
+      song: 'Lover', artist: 'Taylor Swift', album: 'Lover, 2019',
+      spotify: '1dGr1c8CrMLDpV6mPbImSI',
+      photos: [
+        { src: 'photos/n8.jpg', cap: 'les llums, fins al gener', alt: 'Natàlia i Jaume sota un túnel de llums blanques' },
+        { src: 'photos/n13.jpg', cap: 'la casa és nostra', alt: 'Natàlia i Jaume sota llums de colors' },
+        { src: 'photos/n5.jpg', cap: 'i les normes també', alt: 'Natàlia i Jaume sota llums verdes' },
+      ],
+      pairs: [
+        { canta: "Que podrien deixar les llums de Nadal penjades fins al gener. La casa és seva, i les normes les posen ells.",
+          nos: "Vam començar un sis de gener, amb les llums encara posades. Aquest Nadal hi hem tornat a passar per sota. Les fotos en són testimoni." },
+        { canta: "Que el coneix de fa quatre dies i ja li sembla tota la vida.",
+          msg: { text: "Carinyo ja sé que t'ho he dit moltíssimes vegades avui, però gràcies per cuidar-me tant. T'estimo ❤️", when: '04/04/26 · 21:17' },
+          nos: "El primer per escrit va ser teu. Jo vaig contestar a les 21:37. Vint minuts. [[E]]ncara no sé què feia." },
+        { canta: "Que fa tres estius que l'estima i que els vol tots. I que vol anar on vagi ell.",
+          nos: "Nosaltres en portem un, d'estiu. Jo també els vull tots. I anar on vagis." },
+        { canta: "I al final fa uns vots: estimar-lo, i ser exagerada i sincera tota la vida.",
+          nos: "Els meus: fer-te riure, escoltar la Taylor amb tu i cantar-la, encara que sigui malament. El tercer ja el compleixo." },
+      ],
+      notes: "La va escriure ella sola. El tros del final sona a vots de casament, i no és casualitat. Aquí vaig deixar de fer broma. Una mica.",
+    },
+
+    /* 6 · LA NIT DE L'ESPELMA --------------------------------- */
+    {
+      n: '6', side: 'A', era: 'lover', dot: '#F2A7C3', fx: 'candle',
+      title: "La nit de l'espelma",
+      when: 'Una de les primeres nits',
+      song: 'Paper Rings', artist: 'Taylor Swift', album: 'Lover, 2019',
+      spotify: '4y5bvROuBDPr5fuwXbIBZR',
+      candle: { label: "Toca l'espelma", before: 'toca-la, va', after: 'exacte. així.' },
+      photos: [
+        { src: 'photos/o7.jpg', cap: 'cap espelma a la vista', alt: 'Natàlia i Jaume fent-se una foto a l’ascensor' },
+        { src: 'photos/o6.jpg', cap: 'cares de no haver trencat res', alt: 'Natàlia i Jaume amb un ram de roses' },
+      ],
+      pairs: [
+        { canta: "Que al principi es va fer la interessant, i després va córrer a llegir-se els llibres que li agraden a ell.",
+          nos: "Jo m'he posat a escoltar Taylor Swift amb llibreta. Cadascú fa el que pot." },
+        { canta: "Records ximples: una piscina glaçada, una paret pintada entre tots dos, despertar-se al seu costat.",
+          nos: "El nostre record ximple: una de les primeres nits, una espelma encesa i una idea que semblava molt bona. No ho era. L'espelma va acabar a terra, i la cera, per tot arreu." },
+        { canta: "Que li agrada tot el que brilla, però que amb ell es casaria amb anells de paper.",
+          nos: "[[M]]oral de la història: amb tu, fins i tot quan surt malament, surt bé." },
+        { canta: "Que també vol la part complicada i desendreçada de la vida amb ell.",
+          nos: "Jo també. Cera inclosa." },
+      ],
+      notes: "És la més esbojarrada del disc. He comprovat que no hi surt cap espelma. La nostra versió és millor.",
+    },
+
+    /* 7 · EL PIS A BANYOLES ----------------------------------- */
+    {
+      n: '7', side: 'B', era: 'showgirl', dot: '#FF9A52',
+      title: 'El pis a Banyoles',
+      when: 'Algun dia, no gaire lluny',
+      song: 'Wi$h Li$t', artist: 'Taylor Swift', album: 'The Life of a Showgirl, 2025',
+      spotify: '2TEQvxxQabwLQMqWMg1qGu',
+      photos: [
+        { src: 'future/futur-pis.jpg', cap: 'el balcó', alt: "Un balcó amb vistes a l'estany de Banyoles" },
+        { src: 'future/futur-sofa.jpg', cap: 'les llums, fins al gener (encara)', alt: 'Una parella al sofà amb un nen adormit, vistos d’esquena' },
+      ],
+      pairs: [
+        { canta: "Que tothom vol alguna cosa: iots, premis, sortir a les portades.",
+          nos: "Nosaltres no hem volgut mai gaire soroll. Plans tranquils, i tu." },
+        { canta: "Ella, en canvi, només vol una persona, uns fills que se li assemblin i que el món els deixi en pau.",
+          nos: "Un [[P]]is a Banyoles. Un balcó. L'estany a prop per anar-hi a passejar. La meva llista és aquesta, amb tu a dalt de tot." },
+        { canta: "I una entrada de casa amb una cistella de bàsquet.",
+          nos: "Nosaltres hi posarem botes d'aigua, al rebedor. De totes les mides." },
+      ],
+      notes: "És del disc nou, el de l'Ofèlia, que era l'única que jo coneixia de la ràdio. Ella diu que aquesta és la seva preferida del disc. La meva també, i no ho dic per quedar bé.",
+    },
+
+    /* 8 · ELS QUE VINGUIN (convidat: Damien Rice) ------------- */
+    {
+      n: '8', side: 'B', era: 'rice', dot: '#8DB27A',
+      feat: 'Artista convidat',
+      voice: 'Ell canta',
+      title: 'Els que vinguin',
+      when: 'Tres. O dos. O un',
+      song: "I Don't Want to Change You", artist: 'Damien Rice', album: 'My Favourite Faded Fantasy, 2014',
+      spotify: '2WOpBtXX02RS4UCzBholDq',
+      photos: [
+        { src: 'future/futur-rebedor.jpg', cap: 'cinc parells de botes (o els que siguin)', alt: 'Un rebedor amb abrics i botes de totes les mides' },
+        { src: 'future/futur-estany.jpg', cap: "diumenge, volta a l'estany", alt: 'Una família passejant vora l’estany, d’esquena' },
+      ],
+      pairs: [
+        { canta: "Que serà a prop sempre que ella vulgui, i que no vol canviar-la ni fer-li canviar d'idea.",
+          nos: "Parlem sovint de quants fills tindrem. En voldríem tres. Però si són dos, dos. Si és un, un. I si no en ve cap, seguirem sent tu i jo, que ja és molt." },
+        { canta: "Que s'acostarà o s'apartarà, segons el que ella necessiti.",
+          nos: "Això d'esperar sense empènyer ja ho vam fer una vegada. I mira com va sortir." },
+        { canta: "Que l'amor que no es viu amb llibertat s'acaba ofegant.",
+          nos: "És el que més m'agrada de nosaltres: que agafem les coses com venen, sense forçar res. [[R]]es a canviar. Ni de tu, ni del que vingui." },
+      ],
+      notes: "També és de les teves. Ell no explica mai de què van les seves cançons, o sigui que l'he entesa a la meva manera. Em quedo aquesta versió.",
+    },
+
+    /* 9 · SEMPRE ---------------------------------------------- */
+    {
+      n: '9', side: 'B', era: 'reputation', dot: '#D8D8D8',
+      title: 'Sempre',
+      when: 'Cada u de gener',
+      song: "New Year's Day", artist: 'Taylor Swift', album: 'reputation, 2017',
+      spotify: '7F5oktn5YOsR9eR5YsFtqb',
+      photos: [
+        { src: 'future/futur-sempre.jpg', cap: "el mateix banc, d'aquí molts anys", alt: 'Una parella gran asseguda en un banc davant l’estany, d’esquena' },
+      ],
+      pairs: [
+        { canta: "La festa s'ha acabat. Hi ha purpurina per terra, i cera d'espelma.",
+          nos: "Cera d'espelma a terra. No sé de què em sona." },
+        { canta: "Que vol les seves mitjanits, però que sobretot hi serà l'endemà, recollint ampolles amb ell.",
+          nos: "Vull totes les festes amb tu. Però sobretot vull els dies u de gener: recollir, fer cafè, quedar-nos." },
+        { canta: "Que no es converteixi mai en un desconegut de qui reconeixeria el riure a qualsevol lloc.",
+          nos: "Aviat farà un any del nostre sis de gener. [[E]]n vull molts més. Tots." },
+      ],
+      notes: "És l'última cançó d'un disc ple de soroll, i acaba amb un piano i prou. La gràcia no és el petó de les dotze. És qui es queda a recollir l'endemà.",
+    },
+  ],
+
+  /* ---- CARTA FINAL --------------------------------------- */
+  final: {
+    kicker: 'Notes del disc',
+    photo: 'photos/o3.jpg',
+    photoAlt: 'Natàlia i Jaume abraçats al capvespre',
+    photoCap: 'tu i jo',
+    letter: [
+      'Natàlia,',
+      "Vaig començar a escoltar-la per entendre què hi veies. He acabat fent-te un disc.",
+      "No et diré que m'he tornat swiftie (encara). Però ara entenc per què t'agrada: perquè parla de coses petites com si fossin enormes. I amb tu, les coses petites ho són.",
+      "Un any. Uns amics que es miraven de lluny, un cotxe, una espera, un sis de gener. I tot el que encara tenim al vault.",
+      'Gràcies per fer-ho fàcil.',
+    ],
+    love: "T'estimo",
+    sign: 'Jaume',
+    again: 'Torna a posar el disc ↺',
+  },
+
+  /* ---- MISSATGE AMAGAT ----------------------------------- */
+  egg: {
+    kicker: 'Hidden track',
+    lead: "Als llibrets dels primers discos, ella hi amagava missatges: lletres en majúscula que, juntes, deien alguna cosa. Aquí n'hi ha una de daurada a cada cançó, de la 1 a la 9. Per ordre.",
+    placeholder: '··· ······',
+    button: 'Prova-ho',
+    right: "L'has trobat.",
+    wrong: 'Encara no. Una lletra daurada per cançó, de la 1 a la 9.',
+  },
+  hidden: {
+    kicker: 'Hidden track',
+    title: 'Per sempre',
+    body: [
+      "L'has trobat. És clar que sí: ets tu qui em va ensenyar a buscar aquestes coses.",
+      "Aquesta és la que ve després de l'última cançó, quan sembla que el disc ja s'ha acabat.",
+      "Ara sona «It's Nice to Have a Friend». Va de dos amics que, amb els anys, acaben compartint casa i vida. M'ha semblat un bon final. O un bon principi.",
+      "Et vull per sempre. I aquesta no l'he hagut d'estudiar.",
+    ],
+    spotify: '1SmiQ65iSAbPto6gPFlBYm',   // It's Nice to Have a Friend
+    video: '',
+  },
+};
