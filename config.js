@@ -66,6 +66,15 @@ window.CONFIG = {
     lead: "Ella en diu «vault» de les cançons que va escriure i va guardar en un calaix, fins que va arribar el moment de treure-les. Les nostres encara no han sortit.",
     button: 'Obre el vault',
     stamp: 'Encara no ha passat',
+    // el tràiler que surt just en obrir el vault (deixa src buit per treure'l)
+    reel: {
+      src: 'media/reel.mp4', poster: 'media/reel.jpg',
+      kicker: 'Tràiler',
+      title: 'Pròximament',
+      lead: 'Abans de les cançons que falten, un avançament de la pel·lícula.',
+      cap: 'cap escena és real. encara.',
+      alt: 'Tràiler imaginat de la nostra família',
+    },
   },
 
   /* ---- LES CANÇONS --------------------------------------- */

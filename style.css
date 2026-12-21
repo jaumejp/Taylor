@@ -191,6 +191,10 @@ body.started .disc{transform:translateX(42%);animation:spin 6s linear infinite}
 .gate .lead{color:#DAD6E6;font-size:16px;max-width:300px}
 .gate.open .btn{opacity:0;pointer-events:none}
 .vaulted[hidden],.final[hidden]{display:none}
+.reel{position:relative;padding:70px 24px 64px;background:#0b0c15;color:var(--ivory);display:flex;flex-direction:column;gap:14px;text-align:center}
+.reel .lead{color:#DAD6E6;margin-bottom:8px}
+.reel .clip video{border-radius:18px;aspect-ratio:9/16;object-fit:cover}
+.reel .clip figcaption{color:var(--mute)}
 
 /* fotos del futur: es revelen */
 .future .polaroid img{filter:blur(14px) sepia(.8) brightness(1.25);transition:filter 2.4s ease .3s}

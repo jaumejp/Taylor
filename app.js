@@ -73,7 +73,19 @@
     const box = $('#chapters');
     let gateDone = false;
     T.forEach((t, i) => {
-      if (t.side === 'B' && !gateDone) { gateDone = true; box.appendChild(renderGate()); }
+      if (t.side === 'B' && !gateDone) {
+        gateDone = true; box.appendChild(renderGate());
+        const r = C.vault.reel;
+        if (r && r.src) {       // el tràiler: primer que es veu en obrir el vault
+          const rs = el('section', 'reel vaulted');
+          rs.id = 'reel'; rs.hidden = true;
+          rs.appendChild(el('p', 'kicker rv', esc(r.kicker)));
+          rs.appendChild(el('h2', 'h-big rv', esc(r.title)));
+          if (r.lead) rs.appendChild(el('p', 'lead rv', esc(r.lead)));
+          rs.appendChild(clip(r, true));
+          box.appendChild(rs);
+        }
+      }
       const s = el('section', 'ch' + (t.side === 'B' ? ' vaulted' : ''));
       s.id = 't' + i;
       s.dataset.i = i;
@@ -222,7 +234,7 @@
       $$('.row.locked').forEach(r => r.classList.remove('locked'));
       paintSeams(); observeAll();
       const first = T.findIndex(t => t.side === 'B');
-      $('#t' + first).scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+      ($('#reel') || $('#t' + first)).scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
     }, reduced ? 0 : 1500);
   }
 
