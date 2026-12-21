@@ -83,6 +83,16 @@
           rs.appendChild(el('h2', 'h-big rv', esc(r.title)));
           if (r.lead) rs.appendChild(el('p', 'lead rv', esc(r.lead)));
           rs.appendChild(clip(r, true));
+          if (r.spotify) {      // la cançó del tràiler
+            const pb = el('button', 'play rv',
+              '<span class="play-ic" aria-hidden="true"></span>' +
+              '<span><b>' + esc(r.song) + '</b><small>' + esc(r.artist) + ' · ' + esc(r.album) + '</small></span>' +
+              '<span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>');
+            pb.type = 'button'; pb.dataset.i = -3;
+            pb.setAttribute('aria-label', C.ui.playLabel + ' ' + r.song);
+            pb.addEventListener('click', () => playId(r.spotify, -3, true));
+            rs.appendChild(pb);
+          }
           box.appendChild(rs);
         }
       }
@@ -397,13 +407,21 @@
     syncButtons();
   }
   // una cançó que no és al tracklist (la del missatge amagat)
-  function playId(id) {
-    SP.idx = -2;
-    if (SP.plain) { $('#sp iframe').src = 'https://open.spotify.com/embed/track/' + id + '?utm_source=generator&theme=0'; nudge(true); syncButtons(); return; }
+  // idx: -2 missatge amagat, -3 tràiler. user: true si l'ha tocat ella,
+  // false si és un canvi automàtic (llavors només sona si ja sonava música).
+  function playId(id, idx, user) {
+    idx = idx == null ? -2 : idx;
+    const uri = 'spotify:track:' + id;
+    if (SP.plain) {
+      if (SP.idx !== idx) $('#sp iframe').src = 'https://open.spotify.com/embed/track/' + id + '?utm_source=generator&theme=0';
+      SP.idx = idx; nudge(true); syncButtons(); return;
+    }
     if (!SP.ctrl) return;
-    SP.uri = 'spotify:track:' + id; SP.pending = true;
-    SP.ctrl.loadUri(SP.uri);
-    setTimeout(() => { if (SP.pending) { SP.pending = false; SP.ctrl.play(); } armNudge(); }, 700);
+    if (SP.uri === uri) { SP.idx = idx; if (user) SP.ctrl.togglePlay(); syncButtons(); return; }
+    const keep = user !== false || !SP.paused;
+    SP.uri = uri; SP.idx = idx; SP.pending = keep;
+    SP.ctrl.loadUri(uri);
+    if (keep) setTimeout(() => { if (SP.pending) { SP.pending = false; SP.ctrl.play(); } armNudge(); }, 700);
     syncButtons();
   }
   let nudgeT = 0;
@@ -417,7 +435,7 @@
   /* =======================================================
      OBSERVADORS: aparicions, parella activa, capítol actiu
      ======================================================= */
-  let ioRv, ioPair, ioCh, ioClip, active = -1, switchT = 0;
+  let ioRv, ioPair, ioCh, ioClip, ioReel, active = -1, switchT = 0;
   function observeAll() {
     if (!('IntersectionObserver' in window)) { $$('.rv').forEach(e => e.classList.add('in')); $$('.pair').forEach(e => e.classList.add('on')); return; }
     ioRv = ioRv || new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); ioRv.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
@@ -431,6 +449,16 @@
       if (e.isIntersecting) { if (!v.ended && !reduced) v.play().catch(() => {}); } else v.pause();
     }), { threshold: 0.6 });
     $$('.clip video').forEach(v => ioClip.observe(v));
+    // quan el tràiler entra a la pantalla, hi posa la seva cançó
+    const rs = $('#reel'), rr = C.vault.reel;
+    if (rs && rr && rr.spotify) {
+      ioReel = ioReel || new IntersectionObserver(es => es.forEach(e => {
+        if (!e.isIntersecting) return;
+        active = -3; fxMode = ''; clearTimeout(switchT);
+        switchT = setTimeout(() => { if (active === -3 && SP.idx !== -3) playId(rr.spotify, -3, false); }, 900);
+      }), { rootMargin: '-48% 0px -48% 0px' });
+      ioReel.observe(rs);
+    }
   }
   function setActive(i, sec) {
     if (i === active) return;

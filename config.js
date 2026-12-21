@@ -69,6 +69,9 @@ window.CONFIG = {
     // el tràiler que surt just en obrir el vault (deixa src buit per treure'l)
     reel: {
       src: 'media/reel.mp4', poster: 'media/reel.jpg',
+      // la cançó que sona amb el tràiler (pel reproductor d'Spotify)
+      spotify: '6ON9UuIq49xXY9GPmHIYRp',
+      song: "The Best Day (Taylor's Version)", artist: 'Taylor Swift', album: "Fearless (Taylor's Version)",
       kicker: 'Tràiler',
       title: 'Pròximament',
       lead: 'Abans de les cançons que falten, un avançament de la pel·lícula.',
